@@ -1,0 +1,68 @@
+{
+  "channel_name": "In-Toone",
+  "videos": [
+    {
+      "id": "cYQthIktNtw",
+      "title": "Adventure Time's Trippiest Episodes"
+    },
+    {
+      "id": "7WyHrEkkEMA",
+      "title": "Why This New Finale Is DEEP... (Rick And Morty S8)"
+    },
+    {
+      "id": "5tpv9AG6W5U",
+      "title": "This Cartoon Episode Changed My Life..."
+    },
+    {
+      "id": "WtguDoXPFoo",
+      "title": "Finn's ENTIRE Story Explained"
+    },
+    {
+      "id": "PyePMqSmKKs",
+      "title": "Evil Morty's ENTIRE Story Explained"
+    },
+    {
+      "id": "ab4xh6F3uOo",
+      "title": "Rick's BIGGEST SECRETS Revealed"
+    },
+    {
+      "id": "G9E6iccJ3JU",
+      "title": "Rick's ENTIRE Story Explained"
+    },
+    {
+      "id": "uuStgXokj9A",
+      "title": "Times Morty Was A VICTIM"
+    },
+    {
+      "id": "vat5bKd82Yw",
+      "title": "Rick And Morty's Most Traumatizing Episodes"
+    },
+    {
+      "id": "H8KJOKZur_c",
+      "title": "Rick And Morty's BEST Moments Season 1"
+    },
+    {
+      "id": "lGGOaNOOUPY",
+      "title": "Rick And Morty's Trippiest Episodes"
+    },
+    {
+      "id": "6K9X1m3lAtE",
+      "title": "Rick And Morty's Weirdest Episodes"
+    },
+    {
+      "id": "_TXdyaVbrjo",
+      "title": "Rick And Morty's Scariest Episodes"
+    },
+    {
+      "id": "4FCwD985I3U",
+      "title": "Every Time Morty Deserved To Go To Jail"
+    },
+    {
+      "id": "xNplaIPabTo",
+      "title": "Every Time Rick Deserved To Go To Jail"
+    }
+  ],
+  "whisper_model": "base",
+  "video_quality": "360",
+  "output_dir": "./transcripts"
+}
