@@ -1,0 +1,29 @@
+[
+  {
+    "id": "south_park",
+    "name": "South Park",
+    "start_year": 1997,
+    "scrape_url": "https://www.springfieldspringfield.co.uk/episode_scripts.php?tv-show=south-park",
+    "script_url_prefix": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=south-park&episode=",
+    "main_characters": ["Cartman", "Kyle", "Stan", "Kenny", "Randy", "Butters", "Mr. Garrison", "Chef"],
+    "active": true
+  },
+  {
+    "id": "family_guy",
+    "name": "Family Guy",
+    "start_year": 1999,
+    "scrape_url": "https://www.springfieldspringfield.co.uk/episode_scripts.php?tv-show=family-guy",
+    "script_url_prefix": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=family-guy&episode=",
+    "main_characters": ["Peter", "Stewie", "Quagmire", "Brian", "Lois", "Meg"],
+    "active": false
+  },
+  {
+    "id": "rick_and_morty",
+    "name": "Rick and Morty",
+    "start_year": 2013,
+    "scrape_url": "https://www.springfieldspringfield.co.uk/episode_scripts.php?tv-show=rick-and-morty",
+    "script_url_prefix": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=rick-and-morty&episode=",
+    "main_characters": ["Rick", "Morty", "Beth", "Jerry", "Summer"],
+    "active": false
+  }
+]

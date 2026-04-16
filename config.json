@@ -1,5 +1,5 @@
 {
-  "channel_name": "In-Toone",
+  "channel_name": "Popsicle",
   "videos": [
     {
       "id": "cYQthIktNtw",
@@ -64,5 +64,20 @@
   ],
   "whisper_model": "base",
   "video_quality": "360",
-  "output_dir": "./transcripts"
+  "output_dir": "./transcripts",
+  "claude_api_key": "YOUR_CLAUDE_API_KEY_HERE",
+  "claude_model": "claude-sonnet-4-6",
+  "scrape": {
+    "south_park_base_url": "https://www.springfieldspringfield.co.uk/episode_scripts.php?tv-show=south-park",
+    "south_park_script_url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=south-park&episode=",
+    "delay_seconds": 2
+  },
+  "generation": {
+    "default_countries": ["US", "UK", "DE", "RU", "CN", "SG", "SA", "JP", "BR", "IN"],
+    "target_word_count": 1400,
+    "scripts_dir": "./scripts"
+  },
+  "wiki": {
+    "wiki_dir": "./wiki"
+  }
 }

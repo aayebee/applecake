@@ -34,3 +34,12 @@ Thumbs.db
 
 # Logs
 *.log
+
+# SQLite database (contains scraped data — commit if you want to share)
+# data/applecake.db
+
+# Generated scripts (large markdown files — optional to commit)
+# scripts/*.md
+
+# Keep directory structure
+!scripts/.gitkeep

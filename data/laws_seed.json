@@ -1,0 +1,359 @@
+{
+  "countries": [
+    {"code": "US", "name": "United States", "region": "North America"},
+    {"code": "UK", "name": "United Kingdom", "region": "Europe"},
+    {"code": "DE", "name": "Germany", "region": "Europe"},
+    {"code": "RU", "name": "Russia", "region": "Europe/Asia"},
+    {"code": "CN", "name": "China", "region": "Asia"},
+    {"code": "SG", "name": "Singapore", "region": "Asia"},
+    {"code": "SA", "name": "Saudi Arabia", "region": "Middle East"},
+    {"code": "JP", "name": "Japan", "region": "Asia"},
+    {"code": "BR", "name": "Brazil", "region": "South America"},
+    {"code": "IN", "name": "India", "region": "Asia"},
+    {"code": "FR", "name": "France", "region": "Europe"},
+    {"code": "AU", "name": "Australia", "region": "Oceania"},
+    {"code": "CA", "name": "Canada", "region": "North America"},
+    {"code": "AE", "name": "UAE", "region": "Middle East"},
+    {"code": "KP", "name": "North Korea", "region": "Asia"}
+  ],
+  "offense_categories": [
+    "hate_speech",
+    "blasphemy",
+    "public_indecency",
+    "defamation",
+    "assault",
+    "obscenity",
+    "drug_use",
+    "public_disorder"
+  ],
+  "laws": [
+    {
+      "country_code": "US",
+      "offense_category": "hate_speech",
+      "law_name": "First Amendment (broad free speech protection)",
+      "punishment": "Generally protected — no federal hate speech law",
+      "notes": "While morally condemned, most hate speech is constitutionally protected under the First Amendment. Only 'true threats' or 'fighting words' cross legal lines.",
+      "source_url": "https://www.law.cornell.edu/wex/first_amendment"
+    },
+    {
+      "country_code": "US",
+      "offense_category": "blasphemy",
+      "law_name": "First Amendment",
+      "punishment": "No punishment — blasphemy laws are unconstitutional",
+      "notes": "The US has no enforceable blasphemy laws. Religious mockery is protected speech.",
+      "source_url": "https://www.law.cornell.edu/wex/first_amendment"
+    },
+    {
+      "country_code": "US",
+      "offense_category": "public_indecency",
+      "law_name": "State indecency/lewdness statutes",
+      "punishment": "Misdemeanor; fines up to $1,000 or up to 1 year jail (varies by state)",
+      "notes": "Public indecency laws vary by state. Generally covers nudity or sexual acts in public places.",
+      "source_url": "https://www.law.cornell.edu/wex/obscenity"
+    },
+    {
+      "country_code": "US",
+      "offense_category": "defamation",
+      "law_name": "State defamation/libel/slander laws",
+      "punishment": "Civil damages — can range from thousands to millions of dollars",
+      "notes": "Public figures must prove 'actual malice.' Private individuals have lower bar. No criminal defamation at federal level.",
+      "source_url": "https://www.law.cornell.edu/wex/defamation"
+    },
+    {
+      "country_code": "US",
+      "offense_category": "assault",
+      "law_name": "State assault and battery statutes",
+      "punishment": "Misdemeanor assault: up to 1 year; Felony assault: 1-25 years depending on severity",
+      "notes": "Simple assault may only require threat of harm; battery requires physical contact.",
+      "source_url": "https://www.law.cornell.edu/wex/assault"
+    },
+    {
+      "country_code": "UK",
+      "offense_category": "hate_speech",
+      "law_name": "Public Order Act 1986 / Racial and Religious Hatred Act 2006",
+      "punishment": "Up to 7 years imprisonment",
+      "notes": "UK law criminalizes threatening speech based on race, religion, sexual orientation, or disability. Stirring up racial hatred can land you 7 years.",
+      "source_url": "https://www.legislation.gov.uk/ukpga/1986/64/contents"
+    },
+    {
+      "country_code": "UK",
+      "offense_category": "blasphemy",
+      "law_name": "Blasphemy laws abolished in 2008",
+      "punishment": "No punishment",
+      "notes": "England and Wales abolished blasphemous libel in 2008. Religious mockery is now legal.",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2008/4/contents"
+    },
+    {
+      "country_code": "UK",
+      "offense_category": "public_indecency",
+      "law_name": "Sexual Offences Act 2003 / Public Order Act 1986",
+      "punishment": "Up to 2 years imprisonment for exposure",
+      "notes": "Intentional exposure to cause alarm or distress is a criminal offence.",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2003/42/contents"
+    },
+    {
+      "country_code": "DE",
+      "offense_category": "hate_speech",
+      "law_name": "Volksverhetzung §130 StGB (Incitement to Hatred)",
+      "punishment": "3 months to 5 years imprisonment",
+      "notes": "Germany takes hate speech extremely seriously due to its Nazi history. Inciting hatred against segments of the population — especially based on ethnicity — carries significant prison time.",
+      "source_url": "https://www.gesetze-im-internet.de/stgb/__130.html"
+    },
+    {
+      "country_code": "DE",
+      "offense_category": "blasphemy",
+      "law_name": "§166 StGB — Disturbing the Peace of Religious Congregations",
+      "punishment": "Up to 3 years imprisonment or fine",
+      "notes": "Germany doesn't have a pure 'blasphemy' law but criminalizes actions that disturb religious peace in a way capable of breaching public order.",
+      "source_url": "https://www.gesetze-im-internet.de/stgb/__166.html"
+    },
+    {
+      "country_code": "DE",
+      "offense_category": "defamation",
+      "law_name": "§186-187 StGB — Üble Nachrede / Verleumdung",
+      "punishment": "Up to 2 years imprisonment (5 years for malicious defamation)",
+      "notes": "Germany criminalizes defamation. Unlike the US, the burden is on the defendant to prove truth.",
+      "source_url": "https://www.gesetze-im-internet.de/stgb/__186.html"
+    },
+    {
+      "country_code": "RU",
+      "offense_category": "hate_speech",
+      "law_name": "Article 282 — Incitement of Hatred",
+      "punishment": "2 to 5 years imprisonment",
+      "notes": "Russia's hate speech law is broadly interpreted and regularly used against dissidents and minority groups.",
+      "source_url": "http://www.consultant.ru/document/cons_doc_LAW_10699/da3c6339b4a6af1c4e5266c013ace33cb5f3c0cb/"
+    },
+    {
+      "country_code": "RU",
+      "offense_category": "blasphemy",
+      "law_name": "Article 148 — Offending Religious Feelings",
+      "punishment": "Up to 3 years imprisonment (or up to 5 years if committed in a religious site)",
+      "notes": "Passed in 2013 following the Pussy Riot case. Offending religious feelings is a criminal offence.",
+      "source_url": "http://www.consultant.ru/document/cons_doc_LAW_10699/"
+    },
+    {
+      "country_code": "RU",
+      "offense_category": "public_indecency",
+      "law_name": "Article 20.1 — Minor Hooliganism",
+      "punishment": "Fine of 500-1000 rubles (~$5-$10) or administrative arrest up to 15 days",
+      "notes": "Public indecency/obscene language in public is handled as administrative offense with small fines.",
+      "source_url": "http://www.consultant.ru/document/cons_doc_LAW_34661/"
+    },
+    {
+      "country_code": "CN",
+      "offense_category": "hate_speech",
+      "law_name": "Criminal Law Article 249 — Inciting Ethnic Discrimination",
+      "punishment": "Up to 3 years imprisonment (up to 10 years if circumstances are serious)",
+      "notes": "China prohibits inciting discrimination against ethnic minorities, though enforcement is selective.",
+      "source_url": "https://www.cecc.gov/resources/legal-provisions/criminal-law-of-the-peoples-republic-of-china"
+    },
+    {
+      "country_code": "CN",
+      "offense_category": "blasphemy",
+      "law_name": "Regulations on Religious Affairs",
+      "punishment": "Administrative fines; up to 15 days detention",
+      "notes": "While no specific 'blasphemy' law exists, mocking state-recognized religions or the Communist Party's ideology can lead to detention.",
+      "source_url": "https://www.cecc.gov/resources/legal-provisions/regulations-on-religious-affairs"
+    },
+    {
+      "country_code": "CN",
+      "offense_category": "public_disorder",
+      "law_name": "Public Security Administration Punishments Law",
+      "punishment": "Up to 15 days detention or fine",
+      "notes": "Broadly applied law allowing police to detain people for 'disturbing social order' without formal charges.",
+      "source_url": "https://www.cecc.gov/resources/legal-provisions/public-security-administration-punishments-law"
+    },
+    {
+      "country_code": "SG",
+      "offense_category": "hate_speech",
+      "law_name": "Sedition Act / Penal Code §298A",
+      "punishment": "Up to 3 years imprisonment and/or fine",
+      "notes": "Singapore takes social harmony extremely seriously. Promoting ill-will between racial or religious groups is a criminal offence.",
+      "source_url": "https://sso.agc.gov.sg/Act/SDA1948"
+    },
+    {
+      "country_code": "SG",
+      "offense_category": "blasphemy",
+      "law_name": "Penal Code §298 — Wounding Religious Feelings",
+      "punishment": "Up to 1 year imprisonment and/or fine",
+      "notes": "Uttering words with deliberate intent to wound the religious feelings of any person is a criminal offence.",
+      "source_url": "https://sso.agc.gov.sg/Act/PC1871"
+    },
+    {
+      "country_code": "SG",
+      "offense_category": "public_indecency",
+      "law_name": "Miscellaneous Offences Act §27A",
+      "punishment": "Up to $2,000 fine and/or 3 months imprisonment",
+      "notes": "Singapore is famously strict — even chewing gum is regulated. Public nudity or obscene acts are harshly dealt with.",
+      "source_url": "https://sso.agc.gov.sg/Act/MOA1906"
+    },
+    {
+      "country_code": "SG",
+      "offense_category": "drug_use",
+      "law_name": "Misuse of Drugs Act",
+      "punishment": "Mandatory caning + up to 10 years imprisonment for possession; death penalty for trafficking above thresholds",
+      "notes": "Singapore has some of the world's toughest drug laws. Possession of even small amounts can result in mandatory caning.",
+      "source_url": "https://sso.agc.gov.sg/Act/MDA1973"
+    },
+    {
+      "country_code": "SA",
+      "offense_category": "blasphemy",
+      "law_name": "Saudi Penal Code (Sharia-based) — Apostasy/Blasphemy",
+      "punishment": "Death penalty (apostasy), up to 10 years imprisonment (blasphemy), flogging",
+      "notes": "Saudi Arabia applies Islamic law (Sharia). Blasphemy against Islam can be punishable by death in extreme cases.",
+      "source_url": "https://www.hrw.org/report/2013/03/20/saudi-arabia-prosecuting-apostasy-and-blasphemy"
+    },
+    {
+      "country_code": "SA",
+      "offense_category": "hate_speech",
+      "law_name": "Anti-Cybercrime Law / Counterterrorism Law",
+      "punishment": "Up to 5 years imprisonment",
+      "notes": "Content deemed to disturb public order or be contrary to Islamic values online can lead to years in prison.",
+      "source_url": "https://www.bsa.gov.sa/ar/regulations/Pages/Regulations2.aspx"
+    },
+    {
+      "country_code": "SA",
+      "offense_category": "public_indecency",
+      "law_name": "Public Decency Law",
+      "punishment": "Arrest, deportation (for foreigners), flogging",
+      "notes": "Saudi Arabia enforces strict dress codes and public behavior standards under Islamic law. Violation can result in arrest and corporal punishment.",
+      "source_url": "https://www.hrw.org/world-report/2020/country-chapters/saudi-arabia"
+    },
+    {
+      "country_code": "JP",
+      "offense_category": "hate_speech",
+      "law_name": "Hate Speech Elimination Act 2016 (non-punitive)",
+      "punishment": "No criminal punishment — educational/awareness measures only",
+      "notes": "Japan's hate speech law is notable for having no criminal penalties. It only calls for public awareness campaigns. However, local ordinances in some cities (like Osaka) impose fines.",
+      "source_url": "https://www.moj.go.jp/JINKEN/jinken04_00108.html"
+    },
+    {
+      "country_code": "JP",
+      "offense_category": "public_indecency",
+      "law_name": "Penal Code §174 — Public Indecency",
+      "punishment": "Up to 6 months imprisonment or fine up to ¥500,000 (~$3,500)",
+      "notes": "Japan's law against public indecency is used for exposure or acts that offend public decency.",
+      "source_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4"
+    },
+    {
+      "country_code": "JP",
+      "offense_category": "defamation",
+      "law_name": "Penal Code §230 — Defamation",
+      "punishment": "Up to 3 years imprisonment or fine up to ¥500,000",
+      "notes": "Defamation is a criminal offence in Japan, not just a civil matter. Truth is a defense only if related to public interest.",
+      "source_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4"
+    },
+    {
+      "country_code": "BR",
+      "offense_category": "hate_speech",
+      "law_name": "Lei do Crime Racial (Law 7,716/1989) + Lei 9,459/1997",
+      "punishment": "1 to 3 years imprisonment for incitement; 2 to 5 years for practicing discrimination",
+      "notes": "Brazil's racial crime law criminalizes incitement to discrimination based on race, color, ethnicity, religion, or nationality.",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm"
+    },
+    {
+      "country_code": "BR",
+      "offense_category": "blasphemy",
+      "law_name": "Penal Code Art. 208 — Vilipêndio a Culto",
+      "punishment": "1 month to 1 year imprisonment",
+      "notes": "Mocking religious ceremonies or objects in a way that offends followers is a criminal offence in Brazil.",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+      "country_code": "IN",
+      "offense_category": "hate_speech",
+      "law_name": "IPC §153A — Promoting Enmity Between Groups",
+      "punishment": "Up to 3 years imprisonment and/or fine",
+      "notes": "India's IPC Section 153A prohibits promoting disharmony or enmity between different groups on grounds of religion, race, caste, etc.",
+      "source_url": "https://indiacode.nic.in/bitstream/123456789/2263/1/aA1860-45.pdf"
+    },
+    {
+      "country_code": "IN",
+      "offense_category": "blasphemy",
+      "law_name": "IPC §295A — Deliberate Acts to Outrage Religious Feelings",
+      "punishment": "Up to 3 years imprisonment and/or fine",
+      "notes": "Section 295A criminalizes deliberate acts intended to outrage religious feelings. Frequently used — convictions can include jail time.",
+      "source_url": "https://indiacode.nic.in/bitstream/123456789/2263/1/aA1860-45.pdf"
+    },
+    {
+      "country_code": "IN",
+      "offense_category": "public_indecency",
+      "law_name": "IPC §294 — Obscene Acts and Songs",
+      "punishment": "Up to 3 months imprisonment and/or fine",
+      "notes": "Obscene acts in a public place are a criminal offence under IPC §294.",
+      "source_url": "https://indiacode.nic.in/bitstream/123456789/2263/1/aA1860-45.pdf"
+    },
+    {
+      "country_code": "FR",
+      "offense_category": "hate_speech",
+      "law_name": "Loi Pleven 1972 / Loi Gayssot 1990",
+      "punishment": "Up to 1 year imprisonment and/or €45,000 fine",
+      "notes": "France prohibits incitement to discrimination, hatred, or violence on grounds of race, religion, ethnicity, nationality, disability, sex, or sexual orientation.",
+      "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000875239/"
+    },
+    {
+      "country_code": "FR",
+      "offense_category": "blasphemy",
+      "law_name": "No blasphemy law (except Alsace-Moselle)",
+      "punishment": "No punishment nationally; up to 1 year in Alsace-Moselle region",
+      "notes": "France abolished its national blasphemy law in 1972, but the historic Alsace-Moselle region retains a remnant of German law that technically criminalizes it.",
+      "source_url": "https://www.legifrance.gouv.fr/"
+    },
+    {
+      "country_code": "AU",
+      "offense_category": "hate_speech",
+      "law_name": "Racial Discrimination Act 1975 §18C",
+      "punishment": "Civil penalties; no criminal punishment at federal level",
+      "notes": "Australia's federal hate speech law is civil, not criminal. However, state laws (e.g., Victorian Racial and Religious Tolerance Act) carry criminal penalties up to 6 months.",
+      "source_url": "https://www.legislation.gov.au/Details/C2014C00014"
+    },
+    {
+      "country_code": "CA",
+      "offense_category": "hate_speech",
+      "law_name": "Criminal Code §319 — Public Incitement of Hatred",
+      "punishment": "Up to 2 years imprisonment",
+      "notes": "Canada criminalizes public incitement of hatred that is likely to lead to a breach of peace, or willful promotion of hatred against identifiable groups.",
+      "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-319.html"
+    },
+    {
+      "country_code": "AE",
+      "offense_category": "hate_speech",
+      "law_name": "Federal Law 2/2015 — Combating Discrimination and Hatred",
+      "punishment": "10 years to life imprisonment for serious cases; fines of AED 500,000+",
+      "notes": "UAE has extremely harsh penalties for hate speech. Promoting discrimination based on religion or region can result in a decade or more in prison.",
+      "source_url": "https://www.uaelegislation.gov.ae"
+    },
+    {
+      "country_code": "AE",
+      "offense_category": "blasphemy",
+      "law_name": "Penal Code — Blasphemy / Insulting Islam",
+      "punishment": "Up to 10 years imprisonment; deportation for foreigners",
+      "notes": "Insulting Islam or the Prophet Muhammad is a serious criminal offence in the UAE. Foreigners are typically deported after serving their sentence.",
+      "source_url": "https://www.uaelegislation.gov.ae"
+    },
+    {
+      "country_code": "KP",
+      "offense_category": "hate_speech",
+      "law_name": "DPRK Criminal Code (non-transparent)",
+      "punishment": "Hard labor camps (kwanliso); public execution in extreme cases",
+      "notes": "North Korea has no free speech. Any content deemed disrespectful to the Kim family or state ideology can result in being sent to a prison camp with entire family.",
+      "source_url": "https://www.hrw.org/world-report/2023/country-chapters/north-korea"
+    },
+    {
+      "country_code": "KP",
+      "offense_category": "blasphemy",
+      "law_name": "DPRK Law on Ideological Subversion",
+      "punishment": "Death penalty or life sentence in labor camp",
+      "notes": "The Kim family is treated as a quasi-religious figure. Any mockery is treated as an attack on the state — punishable by death or life in the infamous Camp 14.",
+      "source_url": "https://www.hrw.org/world-report/2023/country-chapters/north-korea"
+    },
+    {
+      "country_code": "KP",
+      "offense_category": "drug_use",
+      "law_name": "DPRK Law on Narcotics Suppression",
+      "punishment": "Hard labor; death penalty for large-scale trafficking",
+      "notes": "Ironically, North Korea is a major methamphetamine producer, but citizens caught using drugs face harsh labor sentences.",
+      "source_url": "https://www.hrw.org/world-report/2023/country-chapters/north-korea"
+    }
+  ]
+}
